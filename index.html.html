@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mbuotidem Edward — Project &amp; Programme Delivery</title>
+<meta name="description" content="Mbuotidem Edward — project and delivery professional. Project management, PMO and business analysis. Based in Leeds." />
+
+<!-- ============================================================
+  EDIT ME: replace the placeholder links marked << EDIT >>
+  (email, LinkedIn, CV file). Host on GitHub Pages, Netlify or Vercel.
+============================================================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --paper:#F2F3F0;
+    --paper-2:#E4E6E1;
+    --ink:#15191A;
+    --ink-soft:#3B4142;
+    --muted:#646B6A;
+    --line:#D6D9D3;
+    --accent:#1E7A57;      /* on-track green */
+    --accent-soft:#DCEBE3;
+    --card:#FBFBF9;
+
+    --display:"Archivo", system-ui, sans-serif;
+    --body:"IBM Plex Sans", system-ui, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+
+    --wrap:1080px;
+    --pad:clamp(20px,5vw,64px);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);
+    font-size:clamp(1rem,0.55vw + 0.9rem,1.08rem);
+    line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  a{color:inherit}
+  ::selection{background:var(--accent);color:#fff}
+  .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+
+  .eyebrow{
+    font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 1.4rem;display:flex;align-items:center;gap:.7rem;font-weight:500;
+  }
+  .eyebrow::before{content:"";width:24px;height:2px;background:var(--accent);flex:0 0 auto}
+
+  /* ---------- rail ---------- */
+  .rail{position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .rail-inner{max-width:var(--wrap);margin-inline:auto;padding:.7rem var(--pad);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .rail-name{font-family:var(--mono);font-weight:700;font-size:.8rem;letter-spacing:.03em}
+  .rail-name span{color:var(--muted);font-weight:400}
+  .rail-nav{display:flex;gap:1.6rem;align-items:center}
+  .rail-nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+    text-decoration:none;color:var(--muted);transition:color .2s}
+  .rail-nav a:hover,.rail-nav a:focus-visible{color:var(--ink)}
+  .status{font-family:var(--mono);font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--ink-soft);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+  .status .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 0 0 rgba(30,122,87,.5);animation:pulse 2.6s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(30,122,87,.45)}70%{box-shadow:0 0 0 7px rgba(30,122,87,0)}100%{box-shadow:0 0 0 0 rgba(30,122,87,0)}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(56px,11vw,124px) 0 clamp(40px,7vw,76px)}
+  .avail{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.72rem;
+    letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+    color:var(--ink-soft);background:var(--card);margin-bottom:2rem}
+  .avail .d{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2.6s infinite}
+  .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.7rem,9vw,6.2rem);
+    line-height:.95;letter-spacing:-.02em;margin:0}
+  .hero h1 em{font-style:normal;color:var(--muted);font-weight:700}
+  .hero .lede{max-width:54ch;margin:1.7rem 0 0;font-size:clamp(1.1rem,1vw + 1rem,1.32rem);
+    color:var(--ink-soft);line-height:1.55}
+  .hero-meta{margin-top:2.4rem;display:flex;flex-wrap:wrap;gap:.55rem}
+  .chip{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;border:1px solid var(--line);
+    border-radius:6px;padding:.42rem .7rem;color:var(--ink-soft);background:var(--card)}
+  .chip.lead{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(52px,8vw,92px) 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:clamp(2rem,4vw,3rem)}
+  .sec-head h2{font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,4vw,2.8rem);
+    line-height:1.03;letter-spacing:-.01em;margin:0;max-width:24ch}
+  .sec-head p{color:var(--muted);max-width:54ch;margin:1rem 0 0}
+
+  /* ---------- KPI dashboard ---------- */
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .kpi{background:var(--card);padding:1.6rem 1.5rem 1.5rem;display:flex;flex-direction:column}
+  .kpi .k-val{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5vw,2.9rem);
+    line-height:1;letter-spacing:-.02em}
+  .kpi .k-label{font-weight:600;margin-top:.6rem}
+  .kpi .k-ctx{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.02em;margin-top:.3rem;line-height:1.5}
+  .kpi .k-bar{height:6px;background:var(--paper-2);border-radius:99px;margin-top:1.1rem;overflow:hidden}
+  .kpi .k-fill{height:100%;width:0;background:var(--accent);border-radius:99px;
+    transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+
+  /* ---------- featured project ---------- */
+  .feature{border:1px solid var(--accent);border-radius:16px;overflow:hidden;
+    display:grid;grid-template-columns:1.6fr 1fr;background:var(--card);margin-bottom:1rem}
+  .feature .f-main{padding:1.9rem 1.8rem}
+  .feature .f-side{background:var(--accent);color:#fff;padding:1.9rem 1.8rem;
+    display:flex;flex-direction:column;justify-content:center}
+  .feature .f-ref{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:.9rem}
+  .feature h3{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,3vw,1.75rem);
+    line-height:1.1;margin:0 0 .8rem;letter-spacing:-.01em}
+  .feature .f-main p{margin:0 0 1.4rem;color:var(--ink-soft);font-size:.98rem;max-width:52ch}
+  .feature .f-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+  .feature .f-tags span{font-family:var(--mono);font-size:.68rem;letter-spacing:.02em;
+    border:1px solid var(--line);border-radius:6px;padding:.34rem .6rem;color:var(--muted)}
+  .feature .f-big{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,6vw,3.4rem);
+    line-height:1;letter-spacing:-.02em}
+  .feature .f-big.compact{font-size:clamp(1.6rem,3.5vw,2.1rem);line-height:1.15}
+  .feature .f-sub{font-family:var(--mono);font-size:.72rem;letter-spacing:.02em;margin-top:.7rem;
+    opacity:.92;line-height:1.7}
+  @media (max-width:720px){.feature{grid-template-columns:1fr}}
+
+  /* ---------- secondary featured ---------- */
+  .feature-sec{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:14px;padding:1.7rem 1.8rem;margin-bottom:1rem}
+  .feature-sec .fs-ref{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:.7rem}
+  .feature-sec h3{font-family:var(--display);font-weight:800;font-size:1.32rem;line-height:1.1;
+    margin:0 0 .7rem;letter-spacing:-.01em}
+  .feature-sec p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.96rem;max-width:58ch}
+  .feature-sec .f-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+  .feature-sec .f-tags span{font-family:var(--mono);font-size:.68rem;letter-spacing:.02em;
+    border:1px solid var(--line);border-radius:6px;padding:.34rem .6rem;color:var(--muted)}
+  .feature-sec .fs-metric{text-align:right}
+  .feature-sec .fs-big{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.7rem);
+    line-height:1;letter-spacing:-.02em;color:var(--accent)}
+  .feature-sec .fs-sub{font-family:var(--mono);font-size:.68rem;letter-spacing:.02em;color:var(--muted);
+    margin-top:.5rem;line-height:1.6;max-width:15ch;margin-left:auto}
+  @media (max-width:720px){
+    .feature-sec{grid-template-columns:1fr;gap:1.1rem}
+    .feature-sec .fs-metric{text-align:left}
+    .feature-sec .fs-sub{margin-left:0;max-width:none}
+  }
+
+  /* ---------- work cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:1.6rem 1.5rem 1.7rem;display:flex;flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 32px -20px rgba(0,0,0,.4);border-color:#C3CCC6}
+  .card .ref{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;color:var(--muted);
+    display:flex;justify-content:space-between;margin-bottom:1.1rem}
+  .card h3{font-family:var(--display);font-weight:700;font-size:1.28rem;line-height:1.15;margin:0 0 .6rem}
+  .card p{margin:0 0 1.3rem;color:var(--ink-soft);font-size:.97rem}
+  .card .stat{margin-top:auto;font-family:var(--display);font-weight:800;font-size:1.7rem;letter-spacing:-.02em;color:var(--accent)}
+  .card .stat small{display:block;font-family:var(--mono);font-weight:400;font-size:.7rem;letter-spacing:.04em;color:var(--muted);margin-top:.35rem}
+
+  /* ---------- roadmap / timeline ---------- */
+  .track{display:grid;gap:0}
+  .row{display:grid;grid-template-columns:120px 1fr;gap:1.6rem}
+  .row .tc{font-family:var(--mono);font-size:.8rem;color:var(--muted);letter-spacing:.02em;padding-top:.05rem;text-align:right}
+  .row .content{position:relative;padding:0 0 2rem 1.9rem;border-left:2px solid var(--line)}
+  .row:last-child .content{padding-bottom:0}
+  .row .content::before{content:"";position:absolute;left:-8px;top:.15rem;width:13px;height:13px;
+    border-radius:50%;background:var(--paper);border:2px solid var(--accent);box-sizing:border-box}
+  .row:first-child .content::before{background:var(--accent)}
+  .row h3{margin:0;font-size:1.1rem;font-weight:600}
+  .row .org{color:var(--ink-soft)}
+  .row .note{color:var(--muted);font-size:.94rem;margin-top:.35rem}
+
+  /* ---------- credentials ---------- */
+  .creds{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+  .creds h3{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 1.1rem;font-weight:500}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem}
+  .tag{border:1px solid var(--line);border-radius:6px;padding:.42rem .7rem;font-size:.85rem;font-weight:500;background:var(--card)}
+  .creds ul{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+  .creds li strong{display:block;font-weight:600}
+  .creds li span{color:var(--muted);font-family:var(--mono);font-size:.76rem}
+
+  /* ---------- contact ---------- */
+  .contact h2{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,7vw,4.4rem);
+    line-height:1;letter-spacing:-.02em;margin:0 0 1.5rem}
+  .contact .lede{color:var(--ink-soft);max-width:48ch;margin:0 0 2.1rem}
+  .links{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;text-decoration:none;
+    padding:.85rem 1.3rem;border-radius:8px;border:1px solid var(--ink);color:var(--ink);
+    transition:background .2s,color .2s,border-color .2s}
+  .btn:hover,.btn:focus-visible{background:var(--ink);color:var(--paper)}
+  .btn.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.solid:hover,.btn.solid:focus-visible{background:#186347;border-color:#186347;color:#fff}
+
+  footer{padding:2.4rem 0 3rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;
+    justify-content:space-between;gap:1rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--muted)}
+
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+  @media (max-width:720px){
+    .rail-nav{display:none}
+    .creds{grid-template-columns:1fr;gap:1.8rem}
+    .row{grid-template-columns:74px 1fr;gap:1rem}
+    .row .tc{text-align:left}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto}
+    .k-fill{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="rail">
+  <div class="rail-inner">
+    <div class="rail-name">MBUOTIDEM EDWARD</div>
+    <nav class="rail-nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#path">Experience</a>
+      <a href="#creds">Credentials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="status"><span class="dot"></span>Open to roles</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="avail"><span class="d"></span>Open to project and delivery roles</div>
+    <h1>Mbuotidem<br>Edward</h1>
+    <p class="lede">I am a project and delivery professional with an engineering foundation, working across the public sector, healthcare, enterprise technology and digital agencies. I carry work end to end, from business analysis, requirements and process design through to programme delivery, governance and performance reporting. My projects range from AI powered automation and CRM migration to funded employment and skills provision and a €1.8M programme spanning multiple organisations and stakeholders. Whatever the domain, I turn complex work into measured, defensible outcomes, delivered on time and on scope.</p>
+    <div class="hero-meta">
+      <span class="chip lead">PROJECT MANAGEMENT</span>
+      <span class="chip">PROGRAMME DELIVERY</span>
+      <span class="chip">PMO · CONTROLS · KPIs</span>
+      <span class="chip">BUSINESS ANALYSIS</span>
+      <span class="chip">AGILE · WATERFALL</span>
+      <span class="chip">LEEDS, UK</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- KPIs -->
+<section id="metrics">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Track record</p>
+      <h2>Delivery, in numbers</h2>
+      <p>Results from live roles, not projections. Every figure is one I can walk through and defend.</p>
+    </div>
+    <div class="kpis" id="kpis">
+      <div class="kpi" data-fill="95">
+        <div class="k-val">95%</div>
+        <div class="k-label">On-time delivery</div>
+        <div class="k-ctx">Peges Inc · CRM &amp; workflow automation</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+      <div class="kpi" data-fill="50">
+        <div class="k-val">50%</div>
+        <div class="k-label">Faster file retrieval</div>
+        <div class="k-ctx">LTHT · SharePoint migration, 25+ stakeholders / 3 departments</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+      <div class="kpi" data-fill="35">
+        <div class="k-val">35%</div>
+        <div class="k-label">Reduced processing time</div>
+        <div class="k-ctx">Peges Inc · process automation</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+      <div class="kpi" data-fill="25">
+        <div class="k-val">25%</div>
+        <div class="k-label">Efficiency gain</div>
+        <div class="k-ctx">LTHT · Agile adoption</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+      <div class="kpi" data-fill="20">
+        <div class="k-val">20%</div>
+        <div class="k-label">Improved delivery rate</div>
+        <div class="k-ctx">Almond Media</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+      <div class="kpi" data-fill="10">
+        <div class="k-val">10%</div>
+        <div class="k-label">Client retention uplift</div>
+        <div class="k-ctx">Peges Inc</div>
+        <div class="k-bar"><div class="k-fill"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Selected work</p>
+      <h2>Programmes I have delivered</h2>
+      <p>Short case studies where I owned delivery from planning through to the result.</p>
+    </div>
+
+    <div class="feature">
+      <div class="f-main">
+        <div class="f-ref">Featured project · 2019</div>
+        <h3>AFCON 2019 broadcast rights programme</h3>
+        <p>I coordinated the €1.8M CAF broadcast rights programme for the 2019 Africa Cup of Nations, aligning HotSports Media Group, the National Television Authority, sponsors and internal teams. I owned the schedules, RAID logs, governance documentation and status reporting that kept a nationwide broadcast on deadline and in front of millions of viewers.</p>
+        <div class="f-tags">
+          <span>Project coordination</span>
+          <span>RAID &amp; risk management</span>
+          <span>Governance &amp; documentation</span>
+          <span>Stakeholder management</span>
+          <span>Budget &amp; invoice tracking</span>
+          <span>Executive reporting</span>
+        </div>
+      </div>
+      <div class="f-side">
+        <div class="f-big">€1.8M</div>
+        <div class="f-sub">CAF broadcast rights programme<br>Nationwide, free to air<br>Millions of viewers reached</div>
+      </div>
+    </div>
+
+    <div class="feature-sec">
+      <div class="fs-main">
+        <div class="fs-ref">Featured · 2022 – 23</div>
+        <h3>AI workflow automation &amp; Salesforce migration</h3>
+        <p>As a Business Analyst at Peges Inc, I worked with enterprise clients and Agile teams on digital transformation, AI automation and CRM projects. I defined the requirements behind an AI powered workflow automation solution for a global software company, and led the business analysis for a migration from a legacy CRM to Salesforce, from data mapping rules through to User Acceptance Testing.</p>
+        <div class="f-tags">
+          <span>Requirements elicitation</span>
+          <span>Stakeholder workshops</span>
+          <span>User stories &amp; UAT</span>
+          <span>Process &amp; gap analysis</span>
+          <span>Data mapping</span>
+          <span>Salesforce migration</span>
+        </div>
+      </div>
+      <div class="fs-metric">
+        <div class="fs-big">70%</div>
+        <div class="fs-sub">Less manual processing · 12,000+ tasks automated monthly</div>
+      </div>
+    </div>
+
+    <div class="feature-sec">
+      <div class="fs-main">
+        <div class="fs-ref">Featured · Current</div>
+        <h3>Employment &amp; skills programme performance</h3>
+        <p>As Programme Performance Coordinator at the West Yorkshire Combined Authority, I manage the performance of funded employment and skills programmes, including Connect to Work. I hold delivery partners to their contracted KPIs and produce the reporting that keeps funded outcomes on track.</p>
+        <div class="f-tags">
+          <span>Contract management</span>
+          <span>KPI &amp; performance tracking</span>
+          <span>Delivery partner oversight</span>
+          <span>Performance reporting</span>
+          <span>Data &amp; dashboards</span>
+        </div>
+      </div>
+      <div class="fs-metric">
+        <div class="fs-big">Current</div>
+        <div class="fs-sub">Combined authority · funded employment &amp; skills<!-- << EDIT: swap for a headline figure --></div>
+      </div>
+    </div>
+
+    <div class="feature-sec">
+      <div class="fs-main">
+        <div class="fs-ref">Featured · 2023 – 26</div>
+        <h3>Clinical education knowledge migration</h3>
+        <p>As Education and Simulation Technician at Leeds Teaching Hospitals NHS Trust, I led a SharePoint migration across three departments and 25+ stakeholders, restructuring how a clinical education team stored and retrieved its records. I then embedded Agile ways of working to protect the gains and lift day to day efficiency.</p>
+        <div class="f-tags">
+          <span>SharePoint migration</span>
+          <span>Stakeholder management</span>
+          <span>Process improvement</span>
+          <span>Agile adoption</span>
+          <span>Knowledge &amp; records management</span>
+        </div>
+      </div>
+      <div class="fs-metric">
+        <div class="fs-big">50%</div>
+        <div class="fs-sub">Faster retrieval · 25% efficiency gain · 25+ stakeholders</div>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="ref"><span>REF 01</span><span>ALMOND MEDIA</span></div>
+        <h3>LLM software delivery</h3>
+        <p>I worked on an LLM software project at Almond Media as a Business Analyst, supporting the build from requirements through to delivery.</p>
+        <div class="stat">LLM<small>Software build · Business Analyst</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Experience</p>
+      <h2>Where I have delivered</h2>
+    </div>
+    <div class="track">
+      <div class="row">
+        <div class="tc">2026 —</div>
+        <div class="content">
+          <h3>Programme Performance Coordinator</h3>
+          <div class="org">West Yorkshire Combined Authority</div>
+          <div class="note">Employment and skills data and performance. Contract management, KPI tracking and reporting across funded programmes.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="tc">2023 — 26</div>
+        <div class="content">
+          <h3>Education &amp; Simulation Technician</h3>
+          <div class="org">Leeds Teaching Hospitals NHS Trust</div>
+          <div class="note">Clinical education delivery, systems migration and process improvement.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="tc">2022 — 23</div>
+        <div class="content">
+          <h3>Business Analyst</h3>
+          <div class="org">Peges Inc · remote</div>
+          <div class="note">Requirements, process automation and delivery for CRM and lending workflows.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="tc">2021</div>
+        <div class="content">
+          <h3>Business Analyst</h3>
+          <div class="org">Almond Media</div>
+          <div class="note">Business analysis and delivery on an LLM software project.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="tc">2019 — 20</div>
+        <div class="content">
+          <h3>Junior Project Support Analyst</h3>
+          <div class="org">HotSports Media Group</div>
+          <div class="note">Project coordination on the €1.8M AFCON 2019 broadcast rights programme, owning schedules, RAID logs, governance and status reporting.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="creds">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Credentials</p>
+      <h2>Qualified for the work</h2>
+    </div>
+    <div class="creds">
+      <div>
+        <h3>Certifications &amp; memberships</h3>
+        <div class="tags">
+          <span class="tag">PSM I</span>
+          <span class="tag">PSM II</span>
+          <span class="tag">Lean Six Sigma · Green Belt</span>
+          <span class="tag">APM Associate Member</span>
+          <span class="tag">Quality Management Foundation</span>
+          <span class="tag">APRA</span>
+        </div>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong>MSc Project Management</strong><span>Leeds Beckett University</span></li>
+          <li><strong>BEng Electrical &amp; Electronic Engineering</strong><span>Accra Institute of Technology</span></li>
+          <li><strong>Diploma in Professional Leadership</strong><span>Covenant University</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow">Availability</p>
+    <h2>Let us talk</h2>
+    <p class="lede">Open to project and programme delivery, PMO and business analysis roles across Leeds and remote.</p>
+    <div class="links">
+      <a class="btn solid" href="mailto:mbuotidemedward@gmail.com">mbuotidemedward@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/mb-edward/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="Mbuotidem-Edward-CV.pdf" download><!-- name your PDF exactly this and upload it in the same folder as index.html -->Download CV</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <span>© <span id="yr"></span> Mbuotidem Edward</span>
+  <span>Leeds · United Kingdom</span>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var tiles = [].slice.call(document.querySelectorAll('#kpis .kpi'));
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function fill(t){
+      var pct = Math.max(0, Math.min(100, Number(t.dataset.fill) || 0));
+      t.querySelector('.k-fill').style.width = pct + '%';
+    }
+    if (reduce || !('IntersectionObserver' in window)) { tiles.forEach(fill); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ fill(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.4 });
+    tiles.forEach(function(t){ io.observe(t); });
+  })();
+</script>
+</body>
+</html>
